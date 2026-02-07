@@ -1,0 +1,53 @@
+ body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      width: 300px;
+    }
+
+    .rose {
+      font-size: 80px;
+      animation: bloom 2s infinite alternate;
+    }
+
+    @keyframes bloom {
+      from { transform: scale(1); }
+      to { transform: scale(1.2); }
+    }
+
+    h1 {
+      color: #e63946;
+      margin: 10px 0;
+    }
+
+    p {
+      color: #444;
+      font-size: 16px;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      background: #e63946;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #c1121f;
+    }
